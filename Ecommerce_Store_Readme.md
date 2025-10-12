@@ -53,8 +53,8 @@ This interactive dashboard helps identify top-performing states, popular product
 
 ## 🧑‍💻 Developer
 **Name:** Arbaaz  
-**Role:** Excel & MIS Executive (Data Analytics Learner)  
-**Email:** (optional – add if you want)  
+**Role:**  MIS Executive (Data Analytics Learner)  
+**Email:** arbaj980100@gmail.com  
 
 ---
 
@@ -63,4 +63,4 @@ This interactive dashboard helps identify top-performing states, popular product
 2. Open it in **Microsoft Excel (2016 or later)**.  
 3. Explore slicers on the left to filter by *Month*, *Age Range*, or *Channel*.  
 4. Dashboard updates automatically with each filter selection.  
-vv
+
